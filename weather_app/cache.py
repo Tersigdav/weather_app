@@ -1,7 +1,6 @@
 """
 Semplice sistema di caching in memoria.
 
-Obiettivo:
 - Evitare chiamate ripetute all'API per la stessa città in un breve intervallo.
 - Dimostrare una funzionalità "avanzata" rispetto al minimo richiesto.
 """

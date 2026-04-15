@@ -100,7 +100,7 @@ def get_weather_for_city(city: str) -> CityWeather:
 
     temperature = float(current["temperature"])
     windspeed = float(current["windspeed"])
-    # Open-Meteo non fornisce una descrizione testuale, quindi ne creiamo una semplice
+    # Open-Meteo non fornisce una descrizione testuale, ne creiamo una semplice
     description = f"Temp: {temperature}°C, vento: {windspeed} km/h"
 
     return CityWeather(

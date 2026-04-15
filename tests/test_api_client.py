@@ -22,7 +22,7 @@ def test_get_weather_for_city_success(mock_get):
         }
     }
 
-    # L'ordine delle chiamate: prima geocoding, poi meteo
+    # L'ordine delle chiamate: prima geocoding, dopo meteo
     mock_get.side_effect = [geocode_resp, weather_resp]
 
     weather = get_weather_for_city("Perugia")

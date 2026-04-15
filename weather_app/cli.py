@@ -53,7 +53,7 @@ def main(argv: List[str] | None = None) -> int:
             print(f"Descrizione: {weather.description}")
             print()
         except WeatherApiError as exc:
-            # Gestione errori: messaggio chiaro per l'utente
+            # Gestione errori: messaggio per l'utente
             print(f"[ERRORE] Impossibile ottenere il meteo per '{city}': {exc}")
 
     return 0
